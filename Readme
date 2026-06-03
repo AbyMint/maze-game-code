@@ -1,0 +1,32 @@
+Maze Game
+=========
+
+This repository contains the code for a maze game.
+
+Overview
+--------
+
+- Navigate through a maze to reach the goal
+- Track player progress and completion
+- Extend the game with new levels, rules, or assets
+
+Getting Started
+---------------
+
+1. Open the project in your development environment.
+2. Build or run the game from its main entry point.
+3. Follow the in-game instructions to play.
+
+Controls
+--------
+
+Use the movement controls defined in the game to move through the maze and reach the exit.
+
+Project Notes
+------------
+
+Add setup, dependency, and gameplay details here as the project evolves.
+
+ToDo: 
+- fix controlls bc this thing suxx bad
+- test in android ig
